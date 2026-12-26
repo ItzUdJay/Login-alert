@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Alert — Suspicious Sign-In</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      <div class="logo-text">Login Alert</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="alert-badge">
+      <i class="fa-solid fa-triangle-exclamation"></i>
+      Security Notice
+    </div>
+
+    <h1>We Noticed A Suspicious Sign-In Attempt On Your Account.</h1>
+
+    <p class="intro-text">
+      A Sign-In Attempt May Have Been Detected From An Unrecognised Device Or Location. Please Review The Activity Below.
+    </p>
+
+    <div class="disclaimer">
+      <i class="fa-solid fa-circle-info"></i>
+      <span><strong>Demonstration only.</strong> This is a simulated security alert created for educational purposes. No real account has been accessed.</span>
+    </div>
+
+    <div class="activity-card">
+      <div class="card-header">
+        <div class="card-title">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          Recent Activity
+        </div>
+        <div class="status-badge">Unrecognised</div>
+      </div>
+
+      <div class="detail-row">
+        <div class="detail-icon">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+        </div>
+        <div class="detail-content">
+          <div class="detail-label">Device</div>
+          <div class="detail-value">Android Phone – Chrome Browser</div>
+        </div>
+      </div>
+
+      <div class="detail-row">
+        <div class="detail-icon">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <div class="detail-content">
+          <div class="detail-label">Location</div>
+          <div class="detail-value">Manchester, United Kingdom</div>
+        </div>
+      </div>
+
+      <div class="detail-row">
+        <div class="detail-icon">
+          <i class="fa-solid fa-wifi"></i>
+        </div>
+        <div class="detail-content">
+          <div class="detail-label">Network</div>
+          <div class="detail-value">Example Network</div>
+        </div>
+      </div>
+
+      <div class="detail-row">
+        <div class="detail-icon">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <div class="detail-content">
+          <div class="detail-label">Activity Status</div>
+          <div class="detail-value" style="color: var(--red);">Unrecognised Sign-In Attempt</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="check.html" class="btn">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      Review Security Alert
+    </a>
+  </main>
+
+  <footer class="footer">
+    Educational demonstration for cybersecurity awareness • No data is collected
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Alert — Security Check</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      <div class="logo-text">Login Alert</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="form-card" id="securityForm">
+      <h2 class="form-title">Security Verification</h2>
+      <p class="form-subtitle">Please confirm your identity to review this activity. This is a simulated demonstration only.</p>
+
+      <form id="demoForm" onsubmit="return false;">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="your.email@example.com" autocomplete="off">
+          <div class="form-note">Example only — nothing is saved or sent.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="••••••••" autocomplete="off">
+          <div class="form-note">Fictional field for demonstration purposes.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="code">Two-Factor Authentication Code</label>
+          <input type="text" id="code" placeholder="123456" maxlength="6" autocomplete="off" inputmode="numeric">
+          <div class="form-note">Example code — no real authentication is performed.</div>
+        </div>
+
+        <button type="button" class="btn" id="continueBtn">
+          <i class="fa-solid fa-arrow-right"></i>
+          Continue
+        </button>
+      </form>
+    </div>
+
+    <div class="explanation" id="explanation">
+      <h2>
+        <i class="fa-solid fa-graduation-cap"></i>
+        How This Attack Works
+      </h2>
+
+      <p>
+        You just experienced a simulated social engineering attack. Attackers often use <strong>urgency</strong> and <strong>fear</strong> to trick people into revealing sensitive information.
+      </p>
+
+      <p>
+        By showing a fake “suspicious login” alert, they create pressure to act quickly. Many people panic and enter their real email, password, and two-factor code without checking whether the page is genuine.
+      </p>
+
+      <ul>
+        <li>The alert looks professional and official.</li>
+        <li>The language creates worry (“unrecognised device”, “suspicious attempt”).</li>
+        <li>A simple form asks for exactly the information an attacker needs.</li>
+        <li>People often do not notice the website address or small details that reveal it is fake.</li>
+      </ul>
+
+      <div class="key-point">
+        Real companies will never ask you to enter your password or authentication codes on an unexpected page that appeared from an alert. Always go directly to the official website or app yourself, or contact support through a known phone number or email address.
+      </div>
+
+      <p style="margin-top: 1.25rem;">
+        <strong>Key takeaways:</strong> Slow down. Verify the source. Never share login details with untrusted pages. When in doubt, close the page and check your account from a trusted bookmark or official app.
+      </p>
+
+      <div class="button-group" style="margin-top: 1.5rem;">
+        <a href="index.html" class="btn btn-secondary">
+          <i class="fa-solid fa-arrow-left"></i>
+          Back to Alert
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    Educational demonstration for cybersecurity awareness • No information is collected or stored
+  </footer>
+
+  <script>
+    document.getElementById('continueBtn').addEventListener('click', function() {
+      document.getElementById('securityForm').style.display = 'none';
+      const explanation = document.getElementById('explanation');
+      explanation.classList.add('visible');
+      explanation.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    document.getElementById('demoForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+    });
+  </script>
+</body>
+</html>
+
+/* Login Alert - Cybersecurity Awareness Demo */
+/* Professional, responsive design */
+
+:root {
+  --navy: #0B2545;
+  --navy-light: #1a3a6b;
+  --white: #ffffff;
+  --light-grey: #f4f6f9;
+  --grey: #e8ecf1;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --red: #dc2626;
+  --red-light: #fee2e2;
+  --shadow: 0 4px 20px rgba(11, 37, 69, 0.08);
+  --shadow-hover: 0 8px 30px rgba(11, 37, 69, 0.12);
+  --radius: 16px;
+  --transition: all 0.25s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--light-grey);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.logo-text {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+  flex: 1;
+  width: 100%;
+}
+
+.alert-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--red-light);
+  color: var(--red);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.25;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.intro-text {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 1.75rem;
+}
+
+.activity-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--grey);
+  transition: var(--transition);
+}
+
+.activity-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--grey);
+}
+
+.card-title {
+  font-weight: 600;
+  color: var(--navy);
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.status-badge {
+  background: var(--red);
+  color: var(--white);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.detail-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--grey);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.detail-icon {
+  width: 40px;
+  height: 40px;
+  background: var(--light-grey);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--navy);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.detail-content {
+  flex: 1;
+}
+
+.detail-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.15rem;
+}
+
+.detail-value {
+  font-weight: 600;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.disclaimer {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.disclaimer i {
+  margin-top: 0.1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(11, 37, 69, 0.2);
+}
+
+.btn:hover {
+  background: var(--navy-light);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(11, 37, 69, 0.25);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: var(--white);
+  color: var(--navy);
+  border: 2px solid var(--navy);
+  margin-top: 0.75rem;
+  box-shadow: none;
+}
+
+.btn-secondary:hover {
+  background: var(--light-grey);
+}
+
+.form-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.75rem 1.5rem;
+  border: 1px solid var(--grey);
+}
+
+.form-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+  color: var(--navy);
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1.5px solid var(--grey);
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: var(--transition);
+  background: var(--white);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(11, 37, 69, 0.1);
+}
+
+.form-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+}
+
+.explanation {
+  display: none;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.75rem 1.5rem;
+  border: 1px solid var(--grey);
+  margin-top: 1.5rem;
+  animation: fadeIn 0.4s ease;
+}
+
+.explanation.visible {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.explanation h2 {
+  color: var(--navy);
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.explanation p {
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.explanation ul {
+  margin: 1rem 0 1rem 1.25rem;
+  color: var(--text);
+}
+
+.explanation li {
+  margin-bottom: 0.5rem;
+}
+
+.explanation .key-point {
+  background: var(--light-grey);
+  padding: 1rem;
+  border-radius: 10px;
+  border-left: 4px solid var(--navy);
+  margin-top: 1.25rem;
+  font-weight: 500;
+}
+
+.footer {
+  text-align: center;
+  padding: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  background: var(--white);
+  border-top: 1px solid var(--grey);
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 1.5rem 1rem 2.5rem;
+  }
+
+  .activity-card,
+  .form-card,
+  .explanation {
+    padding: 1.25rem 1.1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .detail-row {
+    gap: 0.75rem;
+  }
+
+  .detail-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .btn {
+    width: auto;
+    min-width: 280px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .btn-secondary {
+    margin-left: 0.75rem;
+    margin-top: 0;
+  }
+
+  .button-group {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+}
